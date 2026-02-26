@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Data & outputs
+data/raw/
+data/processed/
+outputs/
+.hf_cache/
+
+# Logs
+*.log
+*.pkl
